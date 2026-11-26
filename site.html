@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Адаптивный сайт</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-family: Arial, sans-serif;
+            background-color: red;
+            transition: background-color 0.3s ease;
+        }
+
+        .content {
+            text-align: center;
+            color: white;
+            padding: 20px;
+        }
+
+        h1 {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+        }
+
+        p {
+            font-size: 1.5rem;
+        }
+
+        @media (max-width: 768px) {
+            body {
+                background-color: blue;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="content">
+        <h1>Привет!</h1>
+        <p>Фон меняется в зависимости от размера экрана устройства</p>
+    </div>
+</body>
+</html>
